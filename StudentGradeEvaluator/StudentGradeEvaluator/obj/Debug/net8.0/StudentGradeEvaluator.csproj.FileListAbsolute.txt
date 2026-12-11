@@ -1,0 +1,14 @@
+/Users/apple/C#/StudentGradeEvaluator/StudentGradeEvaluator/bin/Debug/net8.0/StudentGradeEvaluator
+/Users/apple/C#/StudentGradeEvaluator/StudentGradeEvaluator/bin/Debug/net8.0/StudentGradeEvaluator.deps.json
+/Users/apple/C#/StudentGradeEvaluator/StudentGradeEvaluator/bin/Debug/net8.0/StudentGradeEvaluator.runtimeconfig.json
+/Users/apple/C#/StudentGradeEvaluator/StudentGradeEvaluator/bin/Debug/net8.0/StudentGradeEvaluator.dll
+/Users/apple/C#/StudentGradeEvaluator/StudentGradeEvaluator/bin/Debug/net8.0/StudentGradeEvaluator.pdb
+/Users/apple/C#/StudentGradeEvaluator/StudentGradeEvaluator/obj/Debug/net8.0/StudentGradeEvaluator.GeneratedMSBuildEditorConfig.editorconfig
+/Users/apple/C#/StudentGradeEvaluator/StudentGradeEvaluator/obj/Debug/net8.0/StudentGradeEvaluator.AssemblyInfoInputs.cache
+/Users/apple/C#/StudentGradeEvaluator/StudentGradeEvaluator/obj/Debug/net8.0/StudentGradeEvaluator.AssemblyInfo.cs
+/Users/apple/C#/StudentGradeEvaluator/StudentGradeEvaluator/obj/Debug/net8.0/StudentGradeEvaluator.csproj.CoreCompileInputs.cache
+/Users/apple/C#/StudentGradeEvaluator/StudentGradeEvaluator/obj/Debug/net8.0/StudentGradeEvaluator.dll
+/Users/apple/C#/StudentGradeEvaluator/StudentGradeEvaluator/obj/Debug/net8.0/refint/StudentGradeEvaluator.dll
+/Users/apple/C#/StudentGradeEvaluator/StudentGradeEvaluator/obj/Debug/net8.0/StudentGradeEvaluator.pdb
+/Users/apple/C#/StudentGradeEvaluator/StudentGradeEvaluator/obj/Debug/net8.0/StudentGradeEvaluator.genruntimeconfig.cache
+/Users/apple/C#/StudentGradeEvaluator/StudentGradeEvaluator/obj/Debug/net8.0/ref/StudentGradeEvaluator.dll
